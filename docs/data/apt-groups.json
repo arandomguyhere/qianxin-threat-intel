@@ -2443,43 +2443,6 @@
       "active": true
     },
     {
-      "id": "dustsquad",
-      "name": "DustSquad",
-      "aliases": [
-        "Nomadic Octopus",
-        "EGoManiac",
-        "Golden Falcon",
-        "APT-C-34",
-        "G0133"
-      ],
-      "origin": "Kazakhstan",
-      "origin_coords": [
-        48.02,
-        66.92
-      ],
-      "first_seen": "2014",
-      "description": "Kazakhstan-linked group targeting Central Asian government and diplomatic entities with custom espionage tools.",
-      "targets": [
-        "Government",
-        "Diplomatic",
-        "Political organizations"
-      ],
-      "target_regions": [
-        "Central Asia"
-      ],
-      "ttps": [
-        "Spear-phishing",
-        "Android malware",
-        "Custom backdoors"
-      ],
-      "malware": [
-        "Octopus",
-        "DustSquad Android implant"
-      ],
-      "threat_level": "medium",
-      "active": true
-    },
-    {
       "id": "sandcat",
       "name": "SandCat",
       "aliases": [
@@ -2665,11 +2628,8 @@
       "name": "黄金雕",
       "aliases": [
         "APT-C-34",
-        "DustSquad",
-        "G0133",
         "APT-Q-90",
-        "Golden Falcon",
-        "Nomadic Octopus"
+        "Golden Falcon"
       ],
       "origin": "Iran",
       "origin_coords": [
@@ -2677,7 +2637,7 @@
         51.39
       ],
       "first_seen": "2014",
-      "description": "Kazakhstan-linked group targeting Central Asian government and diplomatic entities with custom espionage tools.",
+      "description": "Kazakhstan-linked group (overlaps with DustSquad/Nomadic Octopus) targeting government entities in Central Asia.",
       "targets": [
         "Government",
         "Diplomatic",
@@ -2693,7 +2653,7 @@
       ],
       "malware": [
         "Octopus",
-        "DustSquad Android implant"
+        "Paperbug"
       ],
       "threat_level": "medium",
       "active": true
@@ -2867,14 +2827,6 @@
       "color": "#eab308",
       "groups_count": 1
     },
-    "Kazakhstan": {
-      "coords": [
-        48.02,
-        66.92
-      ],
-      "color": "#f97316",
-      "groups_count": 3
-    },
     "Uzbekistan": {
       "coords": [
         41.38,
@@ -2882,6 +2834,14 @@
       ],
       "color": "#14b8a6",
       "groups_count": 1
+    },
+    "Kazakhstan": {
+      "coords": [
+        48.02,
+        66.92
+      ],
+      "color": "#f97316",
+      "groups_count": 2
     },
     "Egypt": {
       "coords": [
@@ -2903,8 +2863,8 @@
   "metadata": {
     "source": "QiAnxin Threat Intelligence Center - APT Encyclopedia",
     "source_url": "https://ti.qianxin.com/apt/apt?type=map",
-    "last_updated": "2026-11-23",
-    "total_groups": 61,
+    "last_updated": "2026-11-30",
+    "total_groups": 60,
     "description": "Auto-scraped APT group data from QiAnxin Threat Intelligence Center."
   }
 }
